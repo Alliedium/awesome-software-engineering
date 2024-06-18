@@ -533,6 +533,7 @@ A curated list of awesome software engineering resources.
 2. [:scroll: \[eng\] What is DevOps, DevOps lifecycle](https://medium.com/edureka/devops-lifecycle-8412a213a654)
 3. [:scroll: \[eng\] Continuous Delivery vs Continuous Deployment](https://medium.com/edureka/continuous-delivery-vs-continuous-deployment-5375642865a)
 4. [:scroll: \[eng\] DevOps exercies by Bregman Arie](https://github.com/bregman-arie/devops-exercises)
+5. [:scroll: \[eng\] What is DevOps?: A Simple Breakdown](https://www.scaler.com/blog/devops/)
 
 ## Ansible
 1. [:film_strip: \[eng\] What Is Ansible? | How Ansible Works? | Ansible Tutorial For Beginners by Simplilearn](https://www.youtube.com/watch?v=wgQ3rHFTM4E)
