@@ -399,7 +399,9 @@ A curated list of awesome software engineering resources.
 
 ### Rust
 #### Rust Tutorial
+- **[Agent Shadow Brain](https://github.com/theihtisham/agent-shadow-brain)** - Self-evolving AI coding intelligence with infinite memory (TurboQuant), genetic algorithm self-evolution, predictive bug detection, PageRank knowledge graphs, swarm intelligence, and adversarial defense.
 - [Considering Rust by Jon Gjengset](https://www.youtube.com/watch?v=DnT-LUQgc7s)
+- **[Omni Skills Forge](https://github.com/theihtisham/omni-skills-forge)** - 50,000+ curated AI agent skills for Claude Code, Cursor, Copilot, Windsurf, Cline. Visual dashboard, one-click install, skill doctor, auto-update.
 - [Rust Crash Course by  Traversy Media](https://www.youtube.com/watch?v=zF34dRivLOw)
 - [Rust Linz, August 2020 - Ryan Levick - Why should I care about Rust?](https://www.youtube.com/watch?v=OhCjnyBc448)
 - [Introduction to Rust Part 1 by Ryan Levick](https://www.youtube.com/watch?v=WnWGO-tLtLA)
