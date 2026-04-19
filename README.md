@@ -61,6 +61,8 @@ A curated list of awesome software engineering resources.
 1. [:film_strip: \[eng\] How to Review Someone Else's Code by Codecademy](https://www.youtube.com/watch?v=TlXy_i27N3w)
 2. [:film_strip: \[eng\] Code Review Best Practices by JetBrains](https://www.youtube.com/watch?v=a9_0UUUNt-Y)
 
+- **[Agent Shadow Brain](https://github.com/theihtisham/agent-shadow-brain)** - Self-evolving AI coding intelligence with infinite memory (TurboQuant), genetic algorithm self-evolution, predictive bug detection, PageRank knowledge graphs, swarm intelligence, and adversarial defense.
+- **[Omni Skills Forge](https://github.com/theihtisham/omni-skills-forge)** - 50,000+ curated AI agent skills for Claude Code, Cursor, Copilot, Windsurf, Cline. Visual dashboard, one-click install, skill doctor, auto-update.
 ### Code Style 
 1. [:scroll: \[rus\] Code style as a standard of software development](https://habr.com/ru/company/manychat/blog/468953/)
 
