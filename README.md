@@ -819,3 +819,9 @@ A curated list of awesome software engineering resources.
 5. [:scroll: \[eng\] Development Mode](https://devspace.sh/cli/docs/configuration/development/basics)
 6. [:scroll: \[eng\] Config Variables](https://devspace.sh/cli/docs/configuration/variables/basics)
 7. [:scroll: \[eng\] Config Profiles](https://devspace.sh/cli/docs/configuration/profiles/basics)
+
+## AI-Powered Developer Tools
+
+### AI Coding Agents & Assistants
+1. [:scroll: \[eng\] **Agent Shadow Brain** — AI-powered background code analysis agent for VS Code. Performs real-time architectural analysis, detects code smells, tracks tech debt, and provides intelligent refactoring suggestions while you code. [GitHub](https://github.com/theihtisham/agent-shadow-brain) | [npm](https://www.npmjs.com/package/@theihtisham/agent-shadow-brain)
+2. [:scroll: \[eng\] **Omni Skills Forge** — Universal skill and slash-command manager for AI coding agents. Create, share, and manage custom skills across Claude Code, Cursor, Windsurf, and other AI-powered IDEs. [GitHub](https://github.com/theihtisham/omni-skills-forge) | [npm](https://www.npmjs.com/package/omni-skills-forge)
