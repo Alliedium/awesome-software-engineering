@@ -532,7 +532,8 @@ A curated list of awesome software engineering resources.
 1. [:film_strip: \[eng\] DevOps explained by IBM](https://www.youtube.com/playlist?list=PLOspHqNVtKAAm1dmyiR9WMmw1UBoOwZVj)
 2. [:scroll: \[eng\] What is DevOps, DevOps lifecycle](https://medium.com/edureka/devops-lifecycle-8412a213a654)
 3. [:scroll: \[eng\] Continuous Delivery vs Continuous Deployment](https://medium.com/edureka/continuous-delivery-vs-continuous-deployment-5375642865a)
-4. [:scroll: \[eng\] DevOps exercies by Bregman Arie](https://github.com/bregman-arie/devops-exercises)
+4. [:scroll: [eng] DevOps exercies by Bregman Arie](https://github.com/bregman-arie/devops-exercises)
+5. [:scroll: [eng] Wyrcan Engineering Roadmap: 12-Stage Practitioner Curriculum](https://github.com/Wyrcan-io/roadmap) - Text-first curriculum covering Linux, Docker, AWS, Terraform, CI/CD, Kubernetes, and MLOps.
 
 ## Ansible
 1. [:film_strip: \[eng\] What Is Ansible? | How Ansible Works? | Ansible Tutorial For Beginners by Simplilearn](https://www.youtube.com/watch?v=wgQ3rHFTM4E)
